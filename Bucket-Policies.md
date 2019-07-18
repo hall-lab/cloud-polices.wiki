@@ -35,11 +35,19 @@ Policy for 2 groups, including an owner group and service account:
 
 labels: user, pipeline, project
 
+# README
 
-README [yaml]
-groups, service accounts
-description
-in-use-by users
-used in paper
-software versions
+There should be a README.yaml in the top level of the bucket.
 
+Use `hlcloud buckets readme` to print the current README to the screen. Capture, edit, and upload to a bucket.
+
+## Current Structure
+
+description: null
+groups: []
+pipeline: null
+project: null
+service_account: null
+software_and_versions: {}
+used_in_paper: null
+user: null
