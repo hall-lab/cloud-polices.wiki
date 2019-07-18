@@ -1,6 +1,5 @@
-# Call Sets
-***
 # GATK / Hail
+***
 ## Directory Structures
 ### Cromwell Inputs/Outputs Structure
 Naming: callset-foo [??]
