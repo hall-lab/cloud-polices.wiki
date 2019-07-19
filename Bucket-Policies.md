@@ -42,12 +42,18 @@ There should be a README.yaml in the top level of the bucket.
 Use `hlcloud buckets readme` to print the current README to the screen. Capture, edit, and upload to a bucket.
 
 ## Current Structure
-
+```
 description: null
-groups: []
+groups:
+- OWNER-GROUP
+- OPTIONAL-USERS-GROUP
+- OPTIONAL-USERS-GROUP2
 pipeline: null
 project: null
 service_account: null
-software_and_versions: {}
+software_and_versions:
+  SOFTWARE1: v0.1.0
+  SOFTWARE2: v4.0.2
 used_in_paper: null
 user: null
+```
