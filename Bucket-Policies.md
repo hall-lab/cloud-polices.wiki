@@ -1,4 +1,5 @@
 Policy for just project owners, given no groups or serice account:
+```
 {
     "bindings": [
         {
@@ -9,10 +10,9 @@ Policy for just project owners, given no groups or serice account:
         }
     ]
 }
-
----
-
+```
 Policy for 2 groups, including an owner group and service account:
+```
 {
     "bindings": [
         {
@@ -31,9 +31,8 @@ Policy for 2 groups, including an owner group and service account:
         }
     ]
 }
-
-
-labels: user, pipeline, project
+```
+# labels: user, pipeline, project
 
 # README
 
