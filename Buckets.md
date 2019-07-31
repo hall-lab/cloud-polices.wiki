@@ -1,4 +1,21 @@
-Policy for just project owners, given no groups or serice account:
+# CLI
+The _hlcloud buckets_ command gives sub-commands to create and modify buckets conforming to Hall Lab Bucket policies. This command can be found (along with the full GCP CLI) in the halllab/hlcloud_ docker image.
+## Commands
+```
+hlcloud buckets --help
+Usage: hlcloud buckets [OPTIONS] COMMAND [ARGS]...
+
+  Commands for Buckets
+
+Options:
+  -h, --help  Show this message and exit.
+
+Commands:
+  make           make a bucket with correct permissions and policies
+  update-labels  add or update bucket labels
+```
+# Policies
+Policy for just project owners, given no groups or service account:
 ```
 {
     "bindings": [
