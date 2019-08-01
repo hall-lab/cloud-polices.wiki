@@ -5,8 +5,10 @@ For details on bucket CLI and policies, see the 'Buckets' wiki page
 * "Do you have the Google Cloud CLI (gcloud, gsutil) installed? If not, could you have it installed?"
 * * Instructions: https://cloud.google.com/sdk/install
 
-# Running the Command
-Now that we have our collaborator setup, a google group is needed to manage Hall Lab member access. In this example, we make a bucket to give ownership to the 'hall-lab-supernova-users' group, with access to a collaborator collab@abc.edu. We could specify additional groups, collaborator an d even a service account for this bucket. Labels are also needed for the project and pipeline. These are used to track expenses and cloud usage.
+# Create the Bucket Using
+_The hlcloud command is located in the halllab/hlcloud docker_
+
+Now that we have our collaborator setup, a google group is needed to manage Hall Lab member access. In this example, we make a bucket to give ownership to the 'hall-lab-supernova-users' group, with access to a collaborator collab@abc.edu. We could specify additional groups, collaborator and even a service account for this bucket. Labels are also needed for the project and pipeline. These are used to track expenses and cloud usage.
 ```
 $ hlcloud buckets make gs://mgi-test-bucket -p test-project -l test-pipeline -g hall-lab-supernova-users@wustl.edu -c collab@abc.edu
 Make bucket: gs://mgi-test-bucket
