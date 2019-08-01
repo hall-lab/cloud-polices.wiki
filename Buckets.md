@@ -32,44 +32,21 @@ Update bucket labels...SUCCESS
 Make bucket...SUCCESS
 ```
 # Policies
-Policy for just project owners, given no groups or service account:
-```
-{
-    "bindings": [
-        {
-            "members": [
-                "projectOwner:PROJECT"
-            ],
-            "role": "roles/storage.legacyBucketOwner"
-        }
-    ]
-}
-```
-Policy for 2 groups, including an owner group and service account:
-```
-{
-    "bindings": [
-        {
-            "members": [
-                "projectOwner:PROJECT",
-                "group:OWNER-GROUP@example.com"
-            ],
-            "role": "roles/storage.legacyBucketOwner"
-        },
-        {
-            "members": [
-                "group:USER-GROUP@example.com",
-                "serviceAccount:WORKER@example.com"
-            ],
-            "role": "roles/storage.objectAdmin"
-        }
-    ]
-}
-```
-# labels: user, pipeline, project
+## IAM Policies 
+* Buckets should primarily use IAM for access management
+* Google groups and service accounts should be used for ownership/access instead of individual owners
+* Collaborators can be added as objectAdmin users
+
+### You Need A Group
+Since we are using Google Groups to manage, you will need to be in a group that can be used when creating a bucket. Ask Neil, Eddie, or Haley to create a group if you need one. 
+
+## Showing Policies
+Use the _hlcloud policies buckets__ command to show the current JSON bindings for our policies.``
+
+# Labels
+Required: user, pipeline, project
 
 # README
-
 There should be a README.yaml in the top level of the bucket.
 
 Use `hlcloud buckets readme` to print the current README to the screen. Capture, edit, and upload to a bucket.
