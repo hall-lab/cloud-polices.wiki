@@ -14,23 +14,6 @@ Commands:
   make           make a bucket with correct permissions and policies
   update-labels  add or update bucket labels
 ```
-## Examples
-### Make a Bucket for Collaboration
-Here we make a bucket to give ownership to the 'hall-lab-supernova-users' group, with access to a collaborator collab@abc.edu.
-```
-hlcloud buckets make gs://mgi-test-bucket -p test-project -l test-pipeline -g hall-lab-supernova-users@wustl.edu -c collab@abc.edu
-Make bucket: gs://mgi-test-bucket
-Labels:
- User: mgi-user
- Project: mgi-project
- Pipeline: mgi-pipeline
-Google cloud project: mgi-cloud
-Running: gsutil mb gs://mgi-test-bucket
-Running: gsutil iam set /tmp/iam.json gs://mgi-test-bucket
-Running: gsutil label ch -l user:you -l project:test-project -l pipeline:test-pipeline gs://mgi-test-bucket
-Update bucket labels...SUCCESS
-Make bucket...SUCCESS
-```
 # Policies
 ## IAM Policies 
 * Buckets should primarily use IAM for access management
