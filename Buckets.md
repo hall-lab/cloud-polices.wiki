@@ -18,7 +18,7 @@ Commands:
 ### Make a Bucket for Collaboration
 Here we make a bucket to give ownership to the 'hall-lab-supernova-users' group, with access to a collaborator collab@abc.edu.
 ```
-hlcloud buckets make gs://mgi-test-bucket -p test-project -l test-pipeline -g hall-lab-supernova-users@wustl.edu -u collab@abc.edu
+hlcloud buckets make gs://mgi-test-bucket -p test-project -l test-pipeline -g hall-lab-supernova-users@wustl.edu -c collab@abc.edu
 Make bucket: gs://mgi-test-bucket
 Labels:
  User: mgi-user
