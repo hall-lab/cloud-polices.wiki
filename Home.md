@@ -6,6 +6,7 @@ This page details making buckets and policies.
 This page has details on generating, QC'ing, and annotating call sets. It includes resources, current practices, and directives.
 # Docker Image
 Location: halllab/hlcloud
+This docker has a user with sudo permission named cloudy.
 ## Google Cloud Project Command Suite
 The docker includes gcloud and gsutil
 ## _hlcloud_ command
